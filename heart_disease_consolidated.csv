@@ -1,0 +1,9 @@
+age_group,sex_label,Total_Pacientes,Con_Enfermedad,Prevalencia,Colesterol_Promedio,Presion_Promedio,Freq_Cardiaca_Max
+<40,Hombre,12,6,0.5,222.33,127.17,166.67
+<40,Mujer,5,0,0.0,205.4,121.6,175.0
+40-50,Hombre,53,21,0.4,237.0,124.85,158.96
+40-50,Mujer,22,1,0.05,235.14,122.0,158.5
+50-60,Hombre,91,53,0.58,241.11,132.56,146.9
+50-60,Mujer,35,12,0.34,272.6,137.03,150.89
+>60,Hombre,45,32,0.71,247.09,135.58,135.2
+>60,Mujer,34,12,0.35,277.44,138.76,144.44
